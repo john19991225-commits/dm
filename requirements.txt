@@ -1,12 +1,13 @@
-pandas
-numpy
-scikit-learn
-xgboost
-shap
-joblib
-matplotlib
-seaborn
-scipy
-geopandas
-streamlit
-altair
+# 版本固定為訓練模型時的版本：models/xgb_rent.joblib 需要相同的 scikit-learn 與 xgboost 才能正確載入
+pandas==3.1.2
+numpy==2.5.2
+scikit-learn==1.9.1
+xgboost==3.4.1
+shap==0.54.1
+joblib==1.6.0
+scipy==1.18.1
+matplotlib==3.11.2
+geopandas==1.2.0
+pyarrow==26.0.1
+streamlit==1.67.0
+altair==6.3.0
