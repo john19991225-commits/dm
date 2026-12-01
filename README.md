@@ -30,7 +30,7 @@ python src/cluster.py         # 行政區分群與地圖
 python -m streamlit run app.py   # 開啟租金檢查工具
 ```
 
-原始資料、處理後資料與模型檔體積較大，未放進 repo，執行上面的步驟即可重新產生。
+repo 已附上處理後資料（`data/processed/`）與訓練好的模型（`models/xgb_rent.joblib`），clone 後安裝套件即可直接執行 `python -m streamlit run app.py`。原始資料約 100 MB 未放進 repo，需要時用 `python src/download_data.py` 下載。
 
 ## 資料夾
 
